@@ -29,20 +29,12 @@ Run from the project root, in this order.
 ```powershell
 python add_eos_token.py                  # once only: adds the end-of-caption token
 python clean_captions.py                 # writes train_clean.csv and test_clean.csv
-python training\lstm_char.py 2000 40     # images, max epochs (saves the best epoch)
+python training\lstm_char.py 2000 20    # images, max epochs (saves the best epoch)
 python evaluation\metrics.py 200         # scores 200 test images
 python compare_models.py 50              # optional: BLIP vs LSTM (needs transformers)
 streamlit run app.py                     # starts the website
 ```
 
-## Results
-
-| Measure | Value |
-|---|---|
-| Validation accuracy (next letter, held-out images) | |
-| Test accuracy (next letter, test images) | |
-| BLEU-4 / ROUGE-L (LSTM) | |
-| Caption fits picture: BLIP vs LSTM (CLIP) | |
 
 Accuracy is the share of letters predicted correctly given the true previous
 letters. It shows how well the model predicts text, not how good a finished
