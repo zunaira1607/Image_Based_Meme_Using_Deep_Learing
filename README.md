@@ -51,3 +51,12 @@ caption is.
 
 Model weights are not included because of file size. Train them with the steps
 above. The login in `app.py` is a demo and is not secure.
+
+##screenshots
+<img width="1908" height="894" alt="ed6" src="https://github.com/user-attachments/assets/82917a43-f07a-404c-b07d-5d39e30a2b27" />
+<img width="1908" height="894" alt="ed5" src="https://github.com/user-attachments/assets/94bcad32-069e-4759-8237-5d43a053315e" />
+<img width="1908" height="894" alt="ed4" src="https://github.com/user-attachments/assets/c5f28206-ead7-4ff4-aeca-bc5686aa6ee6" />
+<img width="1908" height="894" alt="ed3" src="https://github.com/user-attachments/assets/c2b37858-a568-42fb-858c-8cce0c5647db" />
+<img width="1908" height="894" alt="ed2" src="https://github.com/user-attachments/assets/7ea3d39f-3980-4040-9d84-0db6f47d932f" />
+<img width="1908" height="894" alt="ed1" src="https://github.com/user-attachments/assets/2cf18da6-708e-4cb4-9ff7-a4fe8cb64dc7" />
+
