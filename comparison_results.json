@@ -1,0 +1,60 @@
+{
+  "samples": 50,
+  "captions_file": "test_clean.csv",
+  "models": {
+    "BLIP (pretrained)": {
+      "BLEU-1": 0.09144310989078046,
+      "BLEU-2": 0.05014433137367769,
+      "BLEU-3": 0.03251871810758353,
+      "BLEU-4": 0.022452357599183202,
+      "ROUGE-1": 0.1435892824191471,
+      "ROUGE-2": 0.04063435695138482,
+      "ROUGE-L": 0.12809477035651196,
+      "METEOR": 0.09658906985480611,
+      "Word F1": 0.11950572069961117,
+      "Exact match": 0.0,
+      "Character error rate": 0.9805270339297156,
+      "Avg caption length (chars)": 69.06,
+      "Uniqueness ratio": 1.0,
+      "CLIP similarity": 0.25562814861536026,
+      "CLIP win rate": 0.72
+    },
+    "LSTM Character": {
+      "BLEU-1": 0.05959349080846051,
+      "BLEU-2": 0.024738698649560357,
+      "BLEU-3": 0.01489724903465742,
+      "BLEU-4": 0.009911724066580667,
+      "ROUGE-1": 0.07382168803603754,
+      "ROUGE-2": 0.001951219512195122,
+      "ROUGE-L": 0.07045556839977724,
+      "METEOR": 0.0549633874777751,
+      "Word F1": 0.07268319417695544,
+      "Exact match": 0.0,
+      "Character error rate": 1.959281382069878,
+      "Avg caption length (chars)": 155.3,
+      "Uniqueness ratio": 0.98,
+      "CLIP similarity": 0.21494867026805878,
+      "CLIP win rate": 0.28
+    }
+  },
+  "token_level": {
+    "BLIP (pretrained)": {
+      "Next-token accuracy": 0.29533213644524237,
+      "Perplexity": 137.35970226203582,
+      "Token type": "word pieces"
+    },
+    "LSTM Character": {
+      "Next-token accuracy": 0.5415783274440519,
+      "Perplexity": 4.727674694819537,
+      "Token type": "characters"
+    }
+  },
+  "notes": {
+    "references": "The real meme text printed on each test image.",
+    "clip": "Cosine similarity between the picture and the caption (CLIP). Higher means the caption fits the picture better."
+  },
+  "reference_captions": {
+    "CLIP similarity": 0.30754937261343,
+    "Avg caption length (chars)": 77.9
+  }
+}

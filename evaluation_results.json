@@ -1,0 +1,45 @@
+{
+  "Model": "LSTM Character",
+  "samples": 500,
+  "captions_file": "test.csv",
+  "captions_cleaned": false,
+  "token_level (teacher forced)": {
+    "Accuracy": 0.4946692822721651,
+    "Top-5 Accuracy": 0.786579385048403,
+    "Precision (weighted)": 0.4944258162491361,
+    "Recall (weighted)": 0.4946692822721651,
+    "F1 (weighted)": 0.4807320392281999,
+    "Precision (macro)": 0.35927776511835774,
+    "Recall (macro)": 0.2850091329399237,
+    "F1 (macro)": 0.29754648716504833,
+    "Loss": 2.105177532213777,
+    "Perplexity": 8.208560164103902
+  },
+  "n_gram_overlap": {
+    "BLEU-1": 0.037035461454776104,
+    "BLEU-2": 0.017135744745355994,
+    "BLEU-3": 0.010518840069562356,
+    "BLEU-4": 0.007050906963848488,
+    "Corpus BLEU-4": 0.0008401244091865951,
+    "ROUGE-1": 0.07753860633561262,
+    "ROUGE-2": 0.004149128210164308,
+    "ROUGE-L": 0.07337210760078111,
+    "METEOR": 0.056118525973685475
+  },
+  "word_level": {
+    "Word Precision": 0.04006464794777091,
+    "Word Recall": 0.07223520541795402,
+    "Word F1": 0.04733945137165274,
+    "Exact Match": 0.0
+  },
+  "character_level": {
+    "Character Error Rate (lower is better)": 1.8324190713913893
+  },
+  "diversity": {
+    "Unique captions": 450,
+    "Uniqueness ratio": 0.9,
+    "Most common caption share": 0.018,
+    "Avg generated length (chars)": 153.756,
+    "Avg reference length (chars)": 86.788
+  }
+}

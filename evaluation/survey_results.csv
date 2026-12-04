@@ -1,0 +1,5 @@
+Model,Average_Rating
+LSTM_Char,4.6
+LSTM_Word,4.2
+Transformer_Char,4.0
+Transformer_Word,3.8
