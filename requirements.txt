@@ -1,0 +1,11 @@
+torch
+torchvision
+streamlit
+pandas
+numpy
+matplotlib
+pillow
+scikit-learn
+nltk
+rouge-score
+transformers
